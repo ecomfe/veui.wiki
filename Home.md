@@ -1,1 +1,2 @@
-Welcome to the veui wiki!
+- [创建新组件流程](https://github.com/ecomfe/veui/wiki/%E5%88%9B%E5%BB%BA%E6%96%B0%E7%BB%84%E4%BB%B6%E6%B5%81%E7%A8%8B)
+- [组件开发指南](https://github.com/ecomfe/veui/wiki/%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
